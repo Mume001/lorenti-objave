@@ -1,4 +1,5 @@
 name: Objavi na Threads
+# Raspored: svakih 15 minuta (UTC)
 
 on:
   schedule:
