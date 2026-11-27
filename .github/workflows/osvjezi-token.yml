@@ -1,0 +1,31 @@
+name: Obnovi Threads token
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  obnovi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Obnovi token kod Mete
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN_LORENTI }}
+          NOVI_TOKEN_DATOTEKA: ${{ runner.temp }}/novi
+        run: python skripte/osvjezi.py
+      - name: Upisi novi token u GitHub secret
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT_LORENTI }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "GRESKA: secret GH_PAT_LORENTI nije postavljen."; exit 1; fi
+          gh secret set THREADS_TOKEN_LORENTI --repo "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/novi"
+          rm -f "$RUNNER_TEMP/novi"
+          echo "Secret THREADS_TOKEN_LORENTI je zamijenjen novim tokenom."

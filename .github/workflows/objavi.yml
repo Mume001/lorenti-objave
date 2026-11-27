@@ -1,0 +1,38 @@
+name: Objavi na Threads
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: objave
+  cancel-in-progress: false
+
+jobs:
+  objavi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Objavi objave kojima je doslo vrijeme
+        id: objavi
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN_LORENTI }}
+        run: python skripte/objavi.py
+      - name: Sacuvaj stanje reda
+        if: always()
+        run: |
+          if git diff --quiet red.json; then exit 0; fi
+          git config user.name "lorenti-objave"
+          git config user.email "actions@users.noreply.github.com"
+          git add red.json
+          git commit -m "Stanje objava $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase
+          git push

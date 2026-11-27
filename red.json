@@ -1,0 +1,79 @@
+{
+  "profil": "lorenti.professional",
+  "threads_user_id": "",
+  "napomena": "Vrijeme (kada) je u UTC ili sa +01:00. status: ceka, objavljeno, greska.",
+  "objave": [
+    {
+      "id": "start-09-puder-l1-l4",
+      "kada": "2026-11-27T20:00:00+00:00",
+      "tip": "IMAGE",
+      "slika": "slike/09-puder-l1-l4.jpg",
+      "tekst": "Puder za volumen podiže kosu od korijena i daje joj mat izgled, bez sjaja.\nL1 je Light Hold, za lagano učvršćivanje i svakodnevni izgled.\nL4 je Ultra Hold, za jako učvršćivanje i izražen volumen.\n\nKoji biste vi uzeli? Pišite nam u inbox ako niste sigurni.\n\n#styling",
+      "status": "ceka"
+    },
+    {
+      "id": "start-08-styling-za-pocetnike",
+      "kada": "2026-11-27T20:01:00+00:00",
+      "tip": "IMAGE",
+      "slika": "slike/08-styling-za-pocetnike.jpg",
+      "tekst": "Tek počinjete sa stylingom? Dovoljna su dva voska i puder za volumen. Na slici su Hair Wax Barber L1, Hair Wax X-Treme Hold 05 i Volume Powder L1, a voskove birate po svojoj frizuri.\nPišite nam i složićemo vam komplet.\n\n#muškafrizura",
+      "status": "ceka"
+    },
+    {
+      "id": "start-07-coloring-wax",
+      "kada": "2026-11-27T20:02:00+00:00",
+      "tip": "IMAGE",
+      "slika": "slike/07-coloring-wax.jpg",
+      "tekst": "Coloring Wax 10, Midnight Black. Oblikuje kosu i u isto vrijeme daje efekat crne boje. Dobar je za naglašavanje pramenova ili kad želite privremeno promijeniti izgled.\n\n#vosakzakosu",
+      "status": "ceka"
+    },
+    {
+      "id": "start-06-samponi",
+      "kada": "2026-11-27T20:03:00+00:00",
+      "tip": "IMAGE",
+      "slika": "slike/06-samponi.jpg",
+      "tekst": "Argan Oil Shampoo je za oštećenu kosu.\nKeratin Complex Shampoo je za suhu i frizzy kosu.\nOba su iz linije Lorenti Tokyo & Seoul Pro Repair.\n\n#njegakose",
+      "status": "ceka"
+    },
+    {
+      "id": "start-05-barber-touch",
+      "kada": "2026-11-27T20:04:00+00:00",
+      "tip": "IMAGE",
+      "slika": "slike/05-barber-touch.jpg",
+      "tekst": "Tri voska iz Barber Touch linije:\nL1 Strong Hold\nL2 Ultimate Hold\nL4 Max Control\n\nZa svakodnevno oblikovanje i urednu mušku frizuru. Koji vam treba? Pitajte nas u inboxu.\n\n#barber",
+      "status": "ceka"
+    },
+    {
+      "id": "start-04-gel-za-brijanje",
+      "kada": "2026-11-27T20:05:00+00:00",
+      "tip": "IMAGE",
+      "slika": "slike/04-gel-za-brijanje.jpg",
+      "tekst": "Barber Shaving Gel u pakovanju od 1000 ml, sa pumpicom. Lakše klizanje britvice i ugodnije brijanje.\nDva mirisa: Iceberg i Wild. Koji biste vi izabrali?\n\n#brijanje",
+      "status": "ceka"
+    },
+    {
+      "id": "start-03-pomada-vosak-puder",
+      "kada": "2026-11-27T20:06:00+00:00",
+      "tip": "IMAGE",
+      "slika": "slike/03-pomada-vosak-puder.jpg",
+      "tekst": "Koja je razlika?\nPomade Clay 06 daje matiraniji, prirodniji izgled i dobra je za teksturu kratke i srednje duge kose.\nHair Wax X-Treme Hold 05 je za snažno učvršćivanje i zahtjevnije frizure.\nVolume Powder L4 podiže kosu od korijena i daje mat izgled.\n\nNapišite nam kakvu frizuru nosite, pa ćemo vam reći šta da probate.\n\n#styling",
+      "status": "ceka"
+    },
+    {
+      "id": "start-02-set-za-bradu",
+      "kada": "2026-11-27T20:07:00+00:00",
+      "tip": "IMAGE",
+      "slika": "slike/02-set-za-bradu.jpg",
+      "tekst": "Uredna brada u tri koraka:\n1. Beard Shampoo sa argan uljem očisti bradu.\n2. Beard Care Oil sa vitaminom E njeguje dlaku i kožu ispod nje.\n3. Beard Care Balm pomaže da brada ostane oblikovana.\n\nSva tri proizvoda su u setu Lorenti Beard Care Kit. Pitajte nas u inboxu.\n\n#njegabrade",
+      "status": "ceka"
+    },
+    {
+      "id": "start-01-o-nama",
+      "kada": "2026-11-27T20:08:00+00:00",
+      "tip": "IMAGE",
+      "slika": "slike/01-o-nama.jpg",
+      "tekst": "Lorenti Professional je barber kozmetika koju sada možete koristiti i kod kuće. Gel za brijanje, njega brade, šamponi, voskovi, pomade i puderi za kosu.\n\nPratite profil, svaki dan pokazujemo naše proizvode i kako se koriste.\n\n#barber",
+      "status": "ceka"
+    }
+  ]
+}
