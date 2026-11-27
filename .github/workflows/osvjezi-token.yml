@@ -1,4 +1,5 @@
 name: Obnovi Threads token
+# Raspored: ponedjeljkom 03:17 UTC
 
 on:
   schedule:
