@@ -1,0 +1,42 @@
+name: Postavi Meta token
+# Rucno, jednom: od META_USER_TOKEN pravi trajni token stranice i upisuje ga u secret.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: objave
+  cancel-in-progress: false
+
+jobs:
+  postavi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Napravi token stranice i provjeri Instagram
+        env:
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          NOVI_TOKEN_DATOTEKA: ${{ runner.temp }}/stranica
+        run: python skripte/postavi_meta.py
+      - name: Upisi token stranice u GitHub secret
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT_LORENTI }}
+        run: |
+          gh secret set META_PAGE_TOKEN_LORENTI --repo "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/stranica"
+          rm -f "$RUNNER_TEMP/stranica"
+          echo "Secret META_PAGE_TOKEN_LORENTI je upisan."
+      - name: Sacuvaj ID-jeve u red.json
+        run: |
+          if git diff --quiet red.json; then exit 0; fi
+          git config user.name "lorenti-objave"
+          git config user.email "actions@users.noreply.github.com"
+          git add red.json
+          git commit -m "Meta: page_id i ig_user_id"
+          git pull --rebase
+          git push

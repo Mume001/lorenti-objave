@@ -1,4 +1,4 @@
-name: Objavi na Threads
+name: Objavi (Threads, Facebook, Instagram)
 # Raspored: svakih 15 minuta (UTC)
 
 on:
@@ -27,6 +27,11 @@ jobs:
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN_LORENTI }}
         run: python skripte/objavi.py
+      - name: Objavi na Facebook i Instagram (objava i story)
+        if: always()
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_LORENTI }}
+        run: python skripte/meta.py
       - name: Sacuvaj stanje reda
         if: always()
         run: |

@@ -25,3 +25,17 @@ Provjere prije svake objave: tekst najviše 500 znakova, bez crtica, najviše je
 | Objavi na Threads | svakih 15 minuta | objavljuje objave kojima je došlo vrijeme |
 | Provjera tokena | ručno | provjerava da token pripada profilu lorenti.professional |
 | Obnovi Threads token | ponedjeljkom u 03:17 UTC | obnavlja token (vrijedi 60 dana) i upisuje novi u secret |
+
+## Facebook i Instagram (od 30.11.2026)
+
+Isti red i isti workflow "Objavi" objavljuju i na Facebook i Instagram, objavu i story (skripta `skripte/meta.py`).
+Objava ide na FB i IG samo ako ima polje `meta`:
+
+```json
+"meta": {"tekst": "opis sa oko 5 hashtagova", "story": "slike/story/x-story.jpg",
+         "fb": "ceka", "ig": "ceka", "fb_story": "ceka", "ig_story": "ceka"}
+```
+
+- Slika objave 1080x1350 JPEG u `slike/`, story 1080x1920 JPEG u `slike/story/`, najviše 8 MB. Skripta to provjerava prije objave.
+- Sve radi tek kad je `meta.ukljuceno` true i upisani `page_id` i `ig_user_id`.
+- Secret `META_PAGE_TOKEN_LORENTI` pravi ručni workflow "Postavi Meta token" iz secreta `META_USER_TOKEN` (uputstvo: Meta-token-uputstvo.pdf u projektu).

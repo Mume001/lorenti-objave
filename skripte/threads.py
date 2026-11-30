@@ -41,7 +41,7 @@ def zahtjev(metoda, url, parametri=None, pokusaja=3):
             if e.code >= 500 and pokusaj < pokusaja:
                 time.sleep(10 * pokusaj)
                 continue
-            raise RuntimeError(f"Threads API {e.code}: {tijelo}") from None
+            raise RuntimeError(f"API {e.code}: {tijelo}") from None
         except urllib.error.URLError as e:
             if pokusaj < pokusaja:
                 time.sleep(10 * pokusaj)

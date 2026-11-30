@@ -2,6 +2,9 @@
   "profil": "lorenti.professional",
   "threads_user_id": "30202434276026066",
   "napomena": "Vrijeme (kada) je u UTC ili sa +01:00. status: ceka, objavljeno, greska.",
+  "meta": {
+    "ukljuceno": false
+  },
   "objave": [
     {
       "id": "start-09-puder-l1-l4",
