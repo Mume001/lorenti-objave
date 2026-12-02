@@ -199,7 +199,7 @@
       "tip": "IMAGE",
       "slika": "slike/18-poklon-za-njega.jpg",
       "tekst": "Ne znate šta pokloniti za praznike? Beard Care Kit dolazi u crnoj kutiji: šampon za bradu, ulje i balzam.\n\nPitajte nas u inboxu.\n\n#poklonzanjega",
-      "status": "ceka",
+      "status": "objavljeno",
       "meta": {
         "tekst": "Ne znate šta pokloniti za praznike? Beard Care Kit dolazi u crnoj kutiji: šampon za bradu, ulje i balzam.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #poklonzanjega #njegabrade #beardcare #bih",
         "story": "slike/story/18-poklon-za-njega-story.jpg",
@@ -207,7 +207,10 @@
         "ig": "ceka",
         "fb_story": "ceka",
         "ig_story": "ceka"
-      }
+      },
+      "objavljeno": "2026-12-02T14:31:22+00:00",
+      "threads_id": "17920315443508258",
+      "link": "https://www.threads.com/@lorenti.professional/post/DgcxjW9IBEC"
     },
     {
       "id": "2026-12-02-19-barber-rutina",
