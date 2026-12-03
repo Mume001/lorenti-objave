@@ -3,7 +3,7 @@
   "threads_user_id": "30202434276026066",
   "napomena": "Vrijeme (kada) je u UTC ili sa +01:00. status: ceka, objavljeno, greska.",
   "meta": {
-    "ukljuceno": false,
+    "ukljuceno": true,
     "page_id": "1314642638390772",
     "ig_user_id": "17841447499417556",
     "ig_username": "lorenti.professional"
@@ -206,10 +206,11 @@
       "meta": {
         "tekst": "Ne znate šta pokloniti za praznike? Beard Care Kit dolazi u crnoj kutiji: šampon za bradu, ulje i balzam.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #poklonzanjega #njegabrade #beardcare #bih",
         "story": "slike/story/18-poklon-za-njega-story.jpg",
-        "fb": "ceka",
-        "ig": "ceka",
-        "fb_story": "ceka",
-        "ig_story": "ceka"
+        "fb": "preskoceno",
+        "ig": "preskoceno",
+        "fb_story": "preskoceno",
+        "ig_story": "preskoceno",
+        "poruka": "preskoceno 3.12.2026 (temelj): datum prošao prije uključenja Meta API-ja"
       },
       "objavljeno": "2026-12-02T14:31:22+00:00",
       "threads_id": "17920315443508258",
@@ -225,10 +226,11 @@
       "meta": {
         "tekst": "Barber rutina kod kuće u tri koraka:\n1. Brijanje uz Barber Shaving Gel Wild.\n2. Njega brade uz Beard Care Kit.\n3. Frizura uz Barber Touch L2 Ultimate Hold.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #barber #njegabrade #vosakzakosu #bih",
         "story": "slike/story/19-barber-rutina-story.jpg",
-        "fb": "ceka",
-        "ig": "ceka",
-        "fb_story": "ceka",
-        "ig_story": "ceka"
+        "fb": "preskoceno",
+        "ig": "preskoceno",
+        "fb_story": "preskoceno",
+        "ig_story": "preskoceno",
+        "poruka": "preskoceno 3.12.2026 (temelj): datum prošao prije uključenja Meta API-ja"
       },
       "objavljeno": "2026-12-02T19:31:19+00:00",
       "threads_id": "17894892486453769",
