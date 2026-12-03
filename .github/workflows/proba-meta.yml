@@ -1,0 +1,22 @@
+name: Proba Meta (bez objave)
+# Rucno: provjera da token stranice moze objaviti na FB i IG, bez javne objave.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  proba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Proba FB i IG bez objave
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN_LORENTI }}
+        run: python skripte/proba_meta.py
