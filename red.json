@@ -218,7 +218,7 @@
     },
     {
       "id": "2026-12-02-19-barber-rutina",
-      "kada": "2026-12-02T19:30:00+00:00",
+      "kada": "2026-12-04T11:30:00+00:00",
       "tip": "IMAGE",
       "slika": "slike/19-barber-rutina.jpg",
       "tekst": "Barber rutina kod kuće u tri koraka:\n1. Brijanje uz Barber Shaving Gel Wild.\n2. Njega brade uz Beard Care Kit.\n3. Frizura uz Barber Touch L2 Ultimate Hold.\n\nPitajte nas u inboxu.\n\n#barber",
@@ -226,15 +226,17 @@
       "meta": {
         "tekst": "Barber rutina kod kuće u tri koraka:\n1. Brijanje uz Barber Shaving Gel Wild.\n2. Njega brade uz Beard Care Kit.\n3. Frizura uz Barber Touch L2 Ultimate Hold.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #barber #njegabrade #vosakzakosu #bih",
         "story": "slike/story/19-barber-rutina-story.jpg",
-        "fb": "preskoceno",
-        "ig": "preskoceno",
-        "fb_story": "preskoceno",
-        "ig_story": "preskoceno",
-        "poruka": "preskoceno 3.12.2026 (temelj): datum prošao prije uključenja Meta API-ja"
+        "fb": "ceka",
+        "ig": "ceka",
+        "fb_story": "ceka",
+        "ig_story": "ceka",
+        "poruka": "preskoceno 3.12.2026 (temelj): datum prošao prije uključenja Meta API-ja",
+        "napomena": "FB i IG nisu izašli 2.12. (Mac van veze); Threads objavljen 2.12., ovdje samo FB i IG 4.12. u 12:30."
       },
       "objavljeno": "2026-12-02T19:31:19+00:00",
       "threads_id": "17894892486453769",
-      "link": "https://www.threads.com/@lorenti.professional/post/DgdT4pMHRF0"
+      "link": "https://www.threads.com/@lorenti.professional/post/DgdT4pMHRF0",
+      "threads_kada": "2026-12-02T19:30:00+00:00"
     },
     {
       "id": "2026-12-04-20-shine-strong-01",
