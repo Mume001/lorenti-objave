@@ -244,15 +244,25 @@
       "tip": "IMAGE",
       "slika": "slike/20-shine-strong-01.jpg",
       "tekst": "Hair Wax Shine & Strong 01 je vosak za one koji vole sjaj. Kosa ostaje uredna i dobro drži, a izgled je sjajan, ne mat.\n\nPitajte nas u inboxu.\n\n#vosakzakosu",
-      "status": "ceka",
+      "status": "objavljeno",
       "meta": {
         "tekst": "Hair Wax Shine & Strong 01 je vosak za one koji vole sjaj. Kosa ostaje uredna i dobro drži, a izgled je sjajan, ne mat.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #vosakzakosu #stylingkose #muškafrizura #bih",
         "story": "slike/story/20-shine-strong-01-story.jpg",
         "fb": "ceka",
         "ig": "ceka",
         "fb_story": "ceka",
-        "ig_story": "ceka"
-      }
+        "ig_story": "ceka",
+        "pokusaja": {
+          "ig": 1,
+          "fb": 1,
+          "ig_story": 1,
+          "fb_story": 1
+        },
+        "poruka": "fb_story: API 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 03-Dec-26 07:00:00 PST. The current time is Friday, 04-Dec-26 01:31:19 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"AirNpqnn1U5cB2sfPqM074W\"}}"
+      },
+      "objavljeno": "2026-12-04T09:31:18+00:00",
+      "threads_id": "18127196314901614",
+      "link": "https://www.threads.com/@lorenti.professional/post/DghYz1pGyXF"
     },
     {
       "id": "2026-12-04-21-puder-3-koraka",
