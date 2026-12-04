@@ -226,17 +226,17 @@
       "meta": {
         "tekst": "Barber rutina kod kuće u tri koraka:\n1. Brijanje uz Barber Shaving Gel Wild.\n2. Njega brade uz Beard Care Kit.\n3. Frizura uz Barber Touch L2 Ultimate Hold.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #barber #njegabrade #vosakzakosu #bih",
         "story": "slike/story/19-barber-rutina-story.jpg",
-        "fb": "ceka",
-        "ig": "ceka",
-        "fb_story": "ceka",
-        "ig_story": "ceka",
-        "poruka": "fb_story: API 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 03-Dec-26 07:00:00 PST. The current time is Friday, 04-Dec-26 03:45:44 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"ABdoPwSe0_7DED5nULPeqhT\"}}",
+        "fb": "greska",
+        "ig": "greska",
+        "fb_story": "greska",
+        "ig_story": "greska",
+        "poruka": "fb_story: API 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 03-Dec-26 07:00:00 PST. The current time is Friday, 04-Dec-26 04:01:24 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"ATHMLJ_alxmExTcRqHa4-b8\"}}",
         "napomena": "FB i IG nisu izašli 2.12. (Mac van veze); Threads objavljen 2.12., ovdje samo FB i IG 4.12. u 12:30.",
         "pokusaja": {
-          "ig": 2,
-          "fb": 2,
-          "ig_story": 2,
-          "fb_story": 2
+          "ig": 3,
+          "fb": 3,
+          "ig_story": 3,
+          "fb_story": 3
         }
       },
       "objavljeno": "2026-12-02T19:31:19+00:00",
