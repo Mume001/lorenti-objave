@@ -143,6 +143,16 @@ def main():
     neuspjeh = 0
     for o in sorted(za_objavu, key=lambda x: x["kada"]):
         m = o["meta"]
+        kasni_h = (sada - dt.datetime.fromisoformat(o["kada"])).total_seconds() / 3600
+        if kasni_h > 3:
+            # Objava koja kasni vise od 3 h se ne salje (4.12.2026), da ne izadje u pogresno doba dana.
+            for k in KANALI:
+                if m.get(k) == "ceka":
+                    m[k] = "preskoceno"
+            m["poruka"] = f"preskoceno: kasni {kasni_h:.1f} h"
+            print(f"[{o['id']}] PRESKOCENO: kasni {kasni_h:.1f} h")
+            sacuvaj(red)
+            continue
         greske = provjeri(o)
         if greske:
             for k in KANALI:
@@ -162,6 +172,12 @@ def main():
                 m[kanal + "_vrijeme"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
                 print(f"[{o['id']}] {kanal}: objavljeno")
             except (RuntimeError, KeyError) as e:
+                if '"code":190' in str(e) or "OAuthException" in str(e) and "access token" in str(e).lower():
+                    # Token istekao ili nevazeci (4.12.2026): ne trosi pokusaje, objava ostaje "ceka".
+                    m["poruka"] = "token: META_PAGE_TOKEN_LORENTI ne vazi, treba novi (Postavi Meta token)"
+                    print(f"[{o['id']}] {kanal}: TOKEN NE VAZI, objava ostaje na cekanju. {str(e)[:200]}")
+                    sacuvaj(red)
+                    return 1
                 p = m.setdefault("pokusaja", {})
                 p[kanal] = p.get(kanal, 0) + 1
                 m["poruka"] = f"{kanal}: {str(e)[:400]}"

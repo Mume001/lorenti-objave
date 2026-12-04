@@ -218,7 +218,7 @@
     },
     {
       "id": "2026-12-02-19-barber-rutina",
-      "kada": "2026-12-04T11:30:00+00:00",
+      "kada": "2026-12-05T11:30:00+00:00",
       "tip": "IMAGE",
       "slika": "slike/19-barber-rutina.jpg",
       "tekst": "Barber rutina kod kuće u tri koraka:\n1. Brijanje uz Barber Shaving Gel Wild.\n2. Njega brade uz Beard Care Kit.\n3. Frizura uz Barber Touch L2 Ultimate Hold.\n\nPitajte nas u inboxu.\n\n#barber",
@@ -226,18 +226,11 @@
       "meta": {
         "tekst": "Barber rutina kod kuće u tri koraka:\n1. Brijanje uz Barber Shaving Gel Wild.\n2. Njega brade uz Beard Care Kit.\n3. Frizura uz Barber Touch L2 Ultimate Hold.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #barber #njegabrade #vosakzakosu #bih",
         "story": "slike/story/19-barber-rutina-story.jpg",
-        "fb": "greska",
-        "ig": "greska",
-        "fb_story": "greska",
-        "ig_story": "greska",
-        "poruka": "fb_story: API 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 03-Dec-26 07:00:00 PST. The current time is Friday, 04-Dec-26 04:01:24 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"ATHMLJ_alxmExTcRqHa4-b8\"}}",
-        "napomena": "FB i IG nisu izašli 2.12. (Mac van veze); Threads objavljen 2.12., ovdje samo FB i IG 4.12. u 12:30.",
-        "pokusaja": {
-          "ig": 3,
-          "fb": 3,
-          "ig_story": 3,
-          "fb_story": 3
-        }
+        "fb": "ceka",
+        "ig": "ceka",
+        "fb_story": "ceka",
+        "ig_story": "ceka",
+        "napomena": "FB i IG nisu izašli 2.12. (Mac van veze); Threads objavljen 2.12., ovdje samo FB i IG 4.12. u 12:30."
       },
       "objavljeno": "2026-12-02T19:31:19+00:00",
       "threads_id": "17894892486453769",
@@ -246,7 +239,7 @@
     },
     {
       "id": "2026-12-04-20-shine-strong-01",
-      "kada": "2026-12-04T09:30:00+00:00",
+      "kada": "2026-12-06T11:30:00+00:00",
       "tip": "IMAGE",
       "slika": "slike/20-shine-strong-01.jpg",
       "tekst": "Hair Wax Shine & Strong 01 je vosak za one koji vole sjaj. Kosa ostaje uredna i dobro drži, a izgled je sjajan, ne mat.\n\nPitajte nas u inboxu.\n\n#vosakzakosu",
@@ -254,21 +247,15 @@
       "meta": {
         "tekst": "Hair Wax Shine & Strong 01 je vosak za one koji vole sjaj. Kosa ostaje uredna i dobro drži, a izgled je sjajan, ne mat.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #vosakzakosu #stylingkose #muškafrizura #bih",
         "story": "slike/story/20-shine-strong-01-story.jpg",
-        "fb": "greska",
-        "ig": "greska",
-        "fb_story": "greska",
-        "ig_story": "greska",
-        "pokusaja": {
-          "ig": 3,
-          "fb": 3,
-          "ig_story": 3,
-          "fb_story": 3
-        },
-        "poruka": "fb_story: API 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 03-Dec-26 07:00:00 PST. The current time is Friday, 04-Dec-26 01:51:25 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"AThaGPxFifolDbEKptMv-IG\"}}"
+        "fb": "ceka",
+        "ig": "ceka",
+        "fb_story": "ceka",
+        "ig_story": "ceka"
       },
       "objavljeno": "2026-12-04T09:31:18+00:00",
       "threads_id": "18127196314901614",
-      "link": "https://www.threads.com/@lorenti.professional/post/DghYz1pGyXF"
+      "link": "https://www.threads.com/@lorenti.professional/post/DghYz1pGyXF",
+      "threads_kada": "2026-12-04T09:30:00+00:00"
     },
     {
       "id": "2026-12-04-21-puder-3-koraka",

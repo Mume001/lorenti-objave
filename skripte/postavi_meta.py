@@ -21,6 +21,17 @@ def main():
     if not u:
         print("GRESKA: secret META_USER_TOKEN nije postavljen.")
         return 1
+    # 4.12.2026: kratki token (1 do 2 h) je napravio token stranice koji je istekao isti dan.
+    # Zato se prihvata samo dugi korisnicki token (vise od 7 dana), a token stranice mora biti bez isteka.
+    import time as _t
+    info = zahtjev("GET", f"{GRAPH}/debug_token", {"input_token": u, "access_token": u}).get("data", {})
+    istice = info.get("expires_at") or 0
+    if istice and istice - _t.time() < 7 * 24 * 3600:
+        sati = max(0, (istice - _t.time()) / 3600)
+        print(f"GRESKA: META_USER_TOKEN je kratki token (istice za {sati:.1f} h). "
+              "Produzi ga u Access Token Debugger (dugme Extend Access Token) i upisi dugi token.")
+        return 1
+    print("Korisnicki token istice:", "nikad" if not istice else _t.strftime("%d.%m.%Y", _t.gmtime(istice)))
     dozvole = zahtjev("GET", f"{GRAPH}/me/permissions", {"access_token": u}).get("data", [])
     dato = sorted(d["permission"] for d in dozvole if d.get("status") == "granted")
     print("Dozvole na tokenu:", ", ".join(dato))
@@ -46,6 +57,11 @@ def main():
     t = s["access_token"]
     # Provjera da token stranice radi i da Instagram dozvoljava objave.
     zahtjev("GET", f"{GRAPH}/{s['id']}", {"fields": "name", "access_token": t})
+    ti = zahtjev("GET", f"{GRAPH}/debug_token", {"input_token": t, "access_token": t}).get("data", {})
+    if ti.get("expires_at"):
+        print("GRESKA: token stranice ima rok isteka, a mora biti trajan. Korisnicki token nije dugi.")
+        return 1
+    print("Token stranice: trajan (bez isteka).")
     lim = zahtjev("GET", f"{GRAPH}/{ig['id']}/content_publishing_limit",
                   {"fields": "quota_usage,config", "access_token": t})
     print(f"Stranica: {s['name']} ({s['id']}), Instagram: @{ig.get('username')} ({ig['id']}), limit: {lim.get('data')}")
