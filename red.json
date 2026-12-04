@@ -248,17 +248,17 @@
       "meta": {
         "tekst": "Hair Wax Shine & Strong 01 je vosak za one koji vole sjaj. Kosa ostaje uredna i dobro drži, a izgled je sjajan, ne mat.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #vosakzakosu #stylingkose #muškafrizura #bih",
         "story": "slike/story/20-shine-strong-01-story.jpg",
-        "fb": "ceka",
-        "ig": "ceka",
-        "fb_story": "ceka",
-        "ig_story": "ceka",
+        "fb": "greska",
+        "ig": "greska",
+        "fb_story": "greska",
+        "ig_story": "greska",
         "pokusaja": {
-          "ig": 2,
-          "fb": 2,
-          "ig_story": 2,
-          "fb_story": 2
+          "ig": 3,
+          "fb": 3,
+          "ig_story": 3,
+          "fb_story": 3
         },
-        "poruka": "fb_story: API 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 03-Dec-26 07:00:00 PST. The current time is Friday, 04-Dec-26 01:45:44 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"A3Ise14JTtDqdzxPk6oXIWz\"}}"
+        "poruka": "fb_story: API 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 03-Dec-26 07:00:00 PST. The current time is Friday, 04-Dec-26 01:51:25 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"AThaGPxFifolDbEKptMv-IG\"}}"
       },
       "objavljeno": "2026-12-04T09:31:18+00:00",
       "threads_id": "18127196314901614",
