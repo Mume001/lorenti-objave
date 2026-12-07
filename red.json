@@ -522,15 +522,26 @@
       "tip": "IMAGE",
       "slika": "slike/30-koliko-voska.jpg",
       "tekst": "Najčešća greška je previše voska. Uzmite koliko zrno graška, protrljajte među dlanovima i nanesite. Ako treba, dodajte još malo.\n\nPitajte nas u inboxu.\n\n#vosakzakosu",
-      "status": "ceka",
+      "status": "objavljeno",
       "meta": {
         "tekst": "Najčešća greška je previše voska. Uzmite koliko zrno graška, protrljajte među dlanovima i nanesite. Ako treba, dodajte još malo.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #vosakzakosu #stylingsavjet #barber #bih",
         "story": "slike/story/30-koliko-voska-story.jpg",
-        "fb": "ceka",
-        "ig": "ceka",
-        "fb_story": "ceka",
-        "ig_story": "ceka"
-      }
+        "fb": "objavljeno",
+        "ig": "objavljeno",
+        "fb_story": "objavljeno",
+        "ig_story": "objavljeno",
+        "ig_id": "18120007082608118",
+        "ig_vrijeme": "2026-12-07T14:31:37+00:00",
+        "fb_id": "1314642638390772_122130958035419424",
+        "fb_vrijeme": "2026-12-07T14:31:43+00:00",
+        "ig_story_id": "18272383675307297",
+        "ig_story_vrijeme": "2026-12-07T14:31:58+00:00",
+        "fb_story_id": "4777367522589425",
+        "fb_story_vrijeme": "2026-12-07T14:32:04+00:00"
+      },
+      "objavljeno": "2026-12-07T14:31:20+00:00",
+      "threads_id": "18108342938377830",
+      "link": "https://www.threads.com/@lorenti.professional/post/DgppiANlmFE"
     },
     {
       "id": "2026-12-07-31-fen-i-pegla",
