@@ -873,15 +873,26 @@
       "tip": "IMAGE",
       "slika": "slike/43-poklon-ispod-jelke.jpg",
       "tekst": "Poklon ispod jelke za onoga ko nosi bradu: Beard Care Kit u crnoj kutiji. Šampon za bradu, ulje i balzam.\n\nPitajte nas u inboxu.\n\n#poklonzanjega",
-      "status": "ceka",
+      "status": "objavljeno",
       "meta": {
         "tekst": "Poklon ispod jelke za onoga ko nosi bradu: Beard Care Kit u crnoj kutiji. Šampon za bradu, ulje i balzam.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #poklonzanjega #njegabrade #beardcare #bih",
         "story": "slike/story/43-poklon-ispod-jelke-story.jpg",
-        "fb": "ceka",
-        "ig": "ceka",
-        "fb_story": "ceka",
-        "ig_story": "ceka"
-      }
+        "fb": "objavljeno",
+        "ig": "objavljeno",
+        "fb_story": "objavljeno",
+        "ig_story": "objavljeno",
+        "ig_id": "18119846861157337",
+        "ig_vrijeme": "2026-12-11T19:31:46+00:00",
+        "fb_id": "1314642638390772_122131597377419424",
+        "fb_vrijeme": "2026-12-11T19:31:50+00:00",
+        "ig_story_id": "18438303754147698",
+        "ig_story_vrijeme": "2026-12-11T19:32:06+00:00",
+        "fb_story_id": "1667275181547200",
+        "fb_story_vrijeme": "2026-12-11T19:32:11+00:00"
+      },
+      "objavljeno": "2026-12-11T19:31:28+00:00",
+      "threads_id": "18656383894021913",
+      "link": "https://www.threads.com/@lorenti.professional/post/Dg0fDejnWDT"
     },
     {
       "id": "2026-12-12-44-dva-gela-dva-mirisa",
