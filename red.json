@@ -927,15 +927,26 @@
       "tip": "IMAGE",
       "slika": "slike/45-dva-sampona.jpg",
       "tekst": "Dva šampona iz linije Lorenti Tokyo & Seoul Pro Repair. Argan Oil Shampoo je za oštećenu kosu. Keratin Complex Shampoo je za suhu i frizzy kosu.\n\nPitajte nas u inboxu.\n\n#njegakose",
-      "status": "ceka",
+      "status": "objavljeno",
       "meta": {
         "tekst": "Dva šampona iz linije Lorenti Tokyo & Seoul Pro Repair. Argan Oil Shampoo je za oštećenu kosu. Keratin Complex Shampoo je za suhu i frizzy kosu.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #njegakose #samponzakosu #keratin #bih",
         "story": "slike/story/45-dva-sampona-story.jpg",
-        "fb": "ceka",
-        "ig": "ceka",
-        "fb_story": "ceka",
-        "ig_story": "ceka"
-      }
+        "fb": "objavljeno",
+        "ig": "objavljeno",
+        "fb_story": "objavljeno",
+        "ig_story": "objavljeno",
+        "ig_id": "17950581882363180",
+        "ig_vrijeme": "2026-12-12T14:31:36+00:00",
+        "fb_id": "1314642638390772_122131698651419424",
+        "fb_vrijeme": "2026-12-12T14:31:40+00:00",
+        "ig_story_id": "17926199595530884",
+        "ig_story_vrijeme": "2026-12-12T14:31:56+00:00",
+        "fb_story_id": "2403542226716500",
+        "fb_story_vrijeme": "2026-12-12T14:32:01+00:00"
+      },
+      "objavljeno": "2026-12-12T14:31:19+00:00",
+      "threads_id": "18660519262060686",
+      "link": "https://www.threads.com/@lorenti.professional/post/Dg2hgI9lszV"
     },
     {
       "id": "2026-12-12-46-volumen-za-slavlje",
