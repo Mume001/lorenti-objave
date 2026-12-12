@@ -900,15 +900,26 @@
       "tip": "IMAGE",
       "slika": "slike/44-dva-gela-dva-mirisa.jpg",
       "tekst": "Barber Shaving Gel dolazi u dva mirisa: Iceberg i Wild. Litar gela sa pumpicom, za dugo brijanje.\n\nKoji ste vi?\n\nPitajte nas u inboxu.\n\n#brijanje",
-      "status": "ceka",
+      "status": "objavljeno",
       "meta": {
         "tekst": "Barber Shaving Gel dolazi u dva mirisa: Iceberg i Wild. Litar gela sa pumpicom, za dugo brijanje.\n\nKoji ste vi?\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #brijanje #gelzabrijanje #barber #bih",
         "story": "slike/story/44-dva-gela-dva-mirisa-story.jpg",
-        "fb": "ceka",
-        "ig": "ceka",
-        "fb_story": "ceka",
-        "ig_story": "ceka"
-      }
+        "fb": "objavljeno",
+        "ig": "objavljeno",
+        "fb_story": "objavljeno",
+        "ig_story": "objavljeno",
+        "ig_id": "18359069782264360",
+        "ig_vrijeme": "2026-12-12T09:31:34+00:00",
+        "fb_id": "1314642638390772_122131663503419424",
+        "fb_vrijeme": "2026-12-12T09:31:38+00:00",
+        "ig_story_id": "17870557815679091",
+        "ig_story_vrijeme": "2026-12-12T09:31:54+00:00",
+        "fb_story_id": "1452485713277664",
+        "fb_story_vrijeme": "2026-12-12T09:31:59+00:00"
+      },
+      "objavljeno": "2026-12-12T09:31:15+00:00",
+      "threads_id": "17916464730564518",
+      "link": "https://www.threads.com/@lorenti.professional/post/Dg1_KNKIb_c"
     },
     {
       "id": "2026-12-12-45-dva-sampona",
