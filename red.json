@@ -1035,15 +1035,26 @@
       "tip": "IMAGE",
       "slika": "slike/49-mat-za-posao.jpg",
       "tekst": "Za posao kad hoćete uredno, a ne sjajno: Pomade Clay 06 Pro-Touch daje mat, prirodan izgled.\n\nPitajte nas u inboxu.\n\n#muškafrizura",
-      "status": "ceka",
+      "status": "objavljeno",
       "meta": {
         "tekst": "Za posao kad hoćete uredno, a ne sjajno: Pomade Clay 06 Pro-Touch daje mat, prirodan izgled.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #muškafrizura #pomada #stylingkose #bih",
         "story": "slike/story/49-mat-za-posao-story.jpg",
-        "fb": "ceka",
-        "ig": "ceka",
-        "fb_story": "ceka",
-        "ig_story": "ceka"
-      }
+        "fb": "objavljeno",
+        "ig": "objavljeno",
+        "fb_story": "objavljeno",
+        "ig_story": "objavljeno",
+        "ig_id": "18175567360486723",
+        "ig_vrijeme": "2026-12-13T19:31:35+00:00",
+        "fb_id": "1314642638390772_122131865325419424",
+        "fb_vrijeme": "2026-12-13T19:31:41+00:00",
+        "ig_story_id": "18100413938679585",
+        "ig_story_vrijeme": "2026-12-13T19:31:58+00:00",
+        "fb_story_id": "1471245091885205",
+        "fb_story_vrijeme": "2026-12-13T19:32:05+00:00"
+      },
+      "objavljeno": "2026-12-13T19:31:15+00:00",
+      "threads_id": "18116192861268538",
+      "link": "https://www.threads.com/@lorenti.professional/post/Dg5onmLmryo"
     },
     {
       "id": "2026-12-14-50-dva-koraka-do-volumena",
