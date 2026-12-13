@@ -981,15 +981,26 @@
       "tip": "IMAGE",
       "slika": "slike/47-brada-za-praznike.jpg",
       "tekst": "Praznične slike sa porodicom? Uredna brada za par minuta: šampon za bradu, par kapi ulja i malo balzama. Sve troje je u Beard Care Kit.\n\nPitajte nas u inboxu.\n\n#njegabrade",
-      "status": "ceka",
+      "status": "objavljeno",
       "meta": {
         "tekst": "Praznične slike sa porodicom? Uredna brada za par minuta: šampon za bradu, par kapi ulja i malo balzama. Sve troje je u Beard Care Kit.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #njegabrade #beardcare #barber #bih",
         "story": "slike/story/47-brada-za-praznike-story.jpg",
-        "fb": "ceka",
-        "ig": "ceka",
-        "fb_story": "ceka",
-        "ig_story": "ceka"
-      }
+        "fb": "objavljeno",
+        "ig": "objavljeno",
+        "fb_story": "objavljeno",
+        "ig_story": "objavljeno",
+        "ig_id": "18164669209458994",
+        "ig_vrijeme": "2026-12-13T09:31:29+00:00",
+        "fb_id": "1314642638390772_122131793115419424",
+        "fb_vrijeme": "2026-12-13T09:31:34+00:00",
+        "ig_story_id": "18132149767642299",
+        "ig_story_vrijeme": "2026-12-13T09:31:50+00:00",
+        "fb_story_id": "1161455152934057",
+        "fb_story_vrijeme": "2026-12-13T09:31:55+00:00"
+      },
+      "objavljeno": "2026-12-13T09:31:13+00:00",
+      "threads_id": "18218953363362401",
+      "link": "https://www.threads.com/@lorenti.professional/post/Dg4j9EEHLZ0"
     },
     {
       "id": "2026-12-13-48-l2-od-jutra",
