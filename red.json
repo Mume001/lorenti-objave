@@ -1143,15 +1143,26 @@
       "tip": "IMAGE",
       "slika": "slike/53-sjaj-za-vecer.jpg",
       "tekst": "Večernji izlazak traži malo sjaja. Hair Wax Shine & Strong 01 drži frizuru i daje joj sjaj.\n\nPitajte nas u inboxu.\n\n#vosakzakosu",
-      "status": "ceka",
+      "status": "objavljeno",
       "meta": {
         "tekst": "Večernji izlazak traži malo sjaja. Hair Wax Shine & Strong 01 drži frizuru i daje joj sjaj.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #vosakzakosu #stylingkose #muškafrizura #bih",
         "story": "slike/story/53-sjaj-za-vecer-story.jpg",
-        "fb": "ceka",
-        "ig": "ceka",
-        "fb_story": "ceka",
-        "ig_story": "ceka"
-      }
+        "fb": "objavljeno",
+        "ig": "objavljeno",
+        "fb_story": "objavljeno",
+        "ig_story": "objavljeno",
+        "ig_id": "18137055670808744",
+        "ig_vrijeme": "2026-12-15T09:31:38+00:00",
+        "fb_id": "1314642638390772_122132076543419424",
+        "fb_vrijeme": "2026-12-15T09:31:43+00:00",
+        "ig_story_id": "18142086877643356",
+        "ig_story_vrijeme": "2026-12-15T09:31:59+00:00",
+        "fb_story_id": "1629813022310444",
+        "fb_story_vrijeme": "2026-12-15T09:32:05+00:00"
+      },
+      "objavljeno": "2026-12-15T09:31:20+00:00",
+      "threads_id": "17998975443098369",
+      "link": "https://www.threads.com/@lorenti.professional/post/Dg9tjpsFopO"
     },
     {
       "id": "2026-12-15-54-brijanje-do-kraja",
