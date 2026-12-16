@@ -1224,15 +1224,26 @@
       "tip": "IMAGE",
       "slika": "slike/56-komplet-za-lice.jpg",
       "tekst": "Brijete obraze, a bradu njegujete? Barber Shaving Gel Wild za brijanje i Beard Care Kit za bradu.\n\nPitajte nas u inboxu.\n\n#njegabrade",
-      "status": "ceka",
+      "status": "objavljeno",
       "meta": {
         "tekst": "Brijete obraze, a bradu njegujete? Barber Shaving Gel Wild za brijanje i Beard Care Kit za bradu.\n\nPitajte nas u inboxu.\n\n#lorentiprofessional #njegabrade #brijanje #beardcare #bih",
         "story": "slike/story/56-komplet-za-lice-story.jpg",
-        "fb": "ceka",
-        "ig": "ceka",
-        "fb_story": "ceka",
-        "ig_story": "ceka"
-      }
+        "fb": "objavljeno",
+        "ig": "objavljeno",
+        "fb_story": "objavljeno",
+        "ig_story": "objavljeno",
+        "ig_id": "18344810518260655",
+        "ig_vrijeme": "2026-12-16T09:31:40+00:00",
+        "fb_id": "1314642638390772_122132212737419424",
+        "fb_vrijeme": "2026-12-16T09:31:44+00:00",
+        "ig_story_id": "17906433108395828",
+        "ig_story_vrijeme": "2026-12-16T09:32:01+00:00",
+        "fb_story_id": "1687847079645533",
+        "fb_story_vrijeme": "2026-12-16T09:32:05+00:00"
+      },
+      "objavljeno": "2026-12-16T09:31:23+00:00",
+      "threads_id": "18175276108461648",
+      "link": "https://www.threads.com/@lorenti.professional/post/DhASW4Jmxhd"
     },
     {
       "id": "2026-12-16-57-crno-za-novu-godinu",
